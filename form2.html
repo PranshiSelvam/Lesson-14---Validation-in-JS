@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input type = "number" id = "num" min = "2" max= "7" required> 
+    <button onclick = "validate()"> submission </button>
+    <p id = "message"></p>
+    <script> 
+    function validate() {
+        var number = document.getElementById("num")
+        if (!number.checkValidity()){
+            document.getElementById("message").innerHTML = number.validationMessage
+        }
+        else {document.getElementById("message").innerHTML = "input ok"} 
+    }
+    </script>
+
+</body>
+</html>
